@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+}
+body{
+    background-color: green;
+}
+.game{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.gameboard{
+    background-color: rgb(54, 54, 54);
+    border: 5px solid black;
+    border-radius: 5px;
+}
